@@ -44,9 +44,9 @@ export const categorias: Categoria[] = [
       },
       {
         nome: "Conversoo para Ar-Condicionado",
-        subtitulo: "Site, atendente com IA e avaliações para técnicos de ar-condicionado",
+        subtitulo: "Piloto em criação, em busca de um técnico para testar",
         href: "https://conversoo-ar.vercel.app/",
-        prev: "/prev/conversooar.webp",
+        prev: "/prev/conversooar-piloto.webp",
         badge: "CONVERSOO",
       },
       {

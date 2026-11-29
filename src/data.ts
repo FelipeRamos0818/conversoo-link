@@ -61,7 +61,7 @@ export const categorias: Categoria[] = [
         subtitulo: "Clínica de quiropraxia e terapias manuais",
         href: "https://lp-rafaelm.vercel.app/",
         prev: "/prev/rafael.webp",
-        badge: "CASE",
+        badge: "EXEMPLO",
       },
       {
         nome: "Curso de Penteados",
@@ -72,7 +72,7 @@ export const categorias: Categoria[] = [
       },
       {
         nome: "Marcato Studio",
-        subtitulo: "Estúdio de tatuagem com presença profissional online",
+        subtitulo: "Modelo para estúdio de sobrancelhas e cílios",
         href: "https://marcato-chi.vercel.app/",
         prev: "/prev/marcato.webp",
         badge: "EXEMPLO",
